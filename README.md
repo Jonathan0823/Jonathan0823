@@ -1,7 +1,7 @@
 # 💫 About Me:
 今日も小さ～い
 
-Full-stack developer who enjoys building web and mobile apps, from clean frontends to the backend and databases behind them.
+Software Engineer who enjoys building web and mobile apps, from clean frontends to the backend and databases behind them.
 
 ![suisei-hoshimachi-suisei](https://github.com/user-attachments/assets/0e92b266-70c6-4053-8c97-4aee5d7aadb8)
 

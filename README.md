@@ -24,4 +24,6 @@ I'm a software engineer. I build web and mobile apps, from the interface to the 
 
 ## 📬 Contact
 
-[Website](https://eguinjonathan.com) · [LinkedIn](https://linkedin.com/in/eguin-jonathan-37a587290) · [Email](mailto:hello@eguinjonathan.com)
+- Website: [eguinjonathan.com](https://eguinjonathan.com)
+- LinkedIn: [Eguin Jonathan](https://linkedin.com/in/eguin-jonathan-37a587290)
+- Email: [hello@eguinjonathan.com](mailto:hello@eguinjonathan.com)

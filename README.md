@@ -1,16 +1,19 @@
 # 💫 About Me:
 今日も小さ～い
 
-Software Engineer who enjoys building web and mobile apps, from clean frontends to the backend and databases behind them.
+I'm a software engineer. I build web and mobile apps, from the interface to the APIs and databases behind them.
 
 ![suisei-hoshimachi-suisei](https://github.com/user-attachments/assets/0e92b266-70c6-4053-8c97-4aee5d7aadb8)
 
 
 ## 🚀 Featured Projects
-- **[auth-go](https://github.com/Jonathan0823/auth-go):** Go authentication starter with rotating refresh tokens and replay detection.
-- **[flyleaf](https://github.com/Jonathan0823/flyleaf):** e-paper firmware that adds a planner, focus timer and expense log to CrossPoint Reader.
-- **[esp32-pc-remote](https://github.com/Jonathan0823/esp32-pc-remote):** wake and control a PC by voice, Telegram or MQTT.
-- **[pi-sonarqube](https://github.com/Jonathan0823/pi-sonarqube):** local SonarQube analysis from within Pi or Claude Code.
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**auth-go**](https://github.com/Jonathan0823/auth-go) | Authentication starter with OAuth, rotating refresh tokens and replay detection | Go, Gin, PostgreSQL |
+| [**flyleaf**](https://github.com/Jonathan0823/flyleaf) | E-paper reader firmware with a planner, focus timer and expense log, built on CrossPoint Reader | C++ |
+| [**esp32-pc-remote**](https://github.com/Jonathan0823/esp32-pc-remote) | Wakes and controls a PC by voice, Telegram or MQTT | C++, Rust, TypeScript |
+| [**pi-sonarqube**](https://github.com/Jonathan0823/pi-sonarqube) | Runs local SonarQube analysis and browses issues from Pi or Claude Code | TypeScript, JavaScript |
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/eguinjonathan) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/eguin-jonathan-37a587290) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@lynz1508) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/GuinnJo1) [![Website](https://img.shields.io/badge/Website-eguinjonathan.com-%234285F4.svg?logo=googlechrome&logoColor=white)](https://eguinjonathan.com) 
